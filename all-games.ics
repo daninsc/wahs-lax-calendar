@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//West Ashley Boys Lacrosse//Schedule 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WAHS Boys Lacrosse 2027: All Games
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wahs-lax-20270222-james-island@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;TZID=America/New_York:20270222T180000
+DTEND;TZID=America/New_York:20270222T200000
+SUMMARY:West Ashley vs James Island (Home)
+LOCATION:West Ashley High School
+DESCRIPTION:West Ashley High School boys lacrosse. Home game vs James Islan
+ d. Start time 6:00 PM. Schedule: https://westashleyboyslacrosse.com/schedu
+ le/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270225-phillip-simmons@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:West Ashley at Phillip Simmons (Away)
+LOCATION:Phillip Simmons High School
+DESCRIPTION:West Ashley High School boys lacrosse. Away game vs Phillip Sim
+ mons. Start time to be announced. Team transportation is provided to away 
+ games\; meet-up time and place will be sent closer to game day. Schedule: 
+ https://westashleyboyslacrosse.com/schedule/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270304-wando@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:West Ashley at Wando (Away)
+LOCATION:Wando High School
+DESCRIPTION:West Ashley High School boys lacrosse. Away game vs Wando. Star
+ t time to be announced. Team transportation is provided to away games\; me
+ et-up time and place will be sent closer to game day. Post-game tailgate. 
+ Schedule: https://westashleyboyslacrosse.com/schedule/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270315-lucy-beckham@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:West Ashley at Lucy Beckham (Away)
+LOCATION:Lucy Beckham High School
+DESCRIPTION:West Ashley High School boys lacrosse. Away game vs Lucy Beckha
+ m. Start time to be announced. Team transportation is provided to away gam
+ es\; meet-up time and place will be sent closer to game day. Schedule: htt
+ ps://westashleyboyslacrosse.com/schedule/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270322-porter-gaud@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;TZID=America/New_York:20270322T180000
+DTEND;TZID=America/New_York:20270322T200000
+SUMMARY:West Ashley vs Porter-Gaud (Home)
+LOCATION:West Ashley High School
+DESCRIPTION:West Ashley High School boys lacrosse. Home game vs Porter-Gaud
+ . Start time 6:00 PM. Schedule: https://westashleyboyslacrosse.com/schedul
+ e/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270407-james-island@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:West Ashley at James Island (Away)
+LOCATION:James Island Charter High School
+DESCRIPTION:West Ashley High School boys lacrosse. Away game vs James Islan
+ d. Start time to be announced. Team transportation is provided to away gam
+ es\; meet-up time and place will be sent closer to game day. Schedule: htt
+ ps://westashleyboyslacrosse.com/schedule/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270414-phillip-simmons@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;TZID=America/New_York:20270414T180000
+DTEND;TZID=America/New_York:20270414T200000
+SUMMARY:West Ashley vs Phillip Simmons (Home)
+LOCATION:West Ashley High School
+DESCRIPTION:West Ashley High School boys lacrosse. Home game vs Phillip Sim
+ mons. Start time 6:00 PM. TENTATIVE: awaiting confirmation. Schedule: http
+ s://westashleyboyslacrosse.com/schedule/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahs-lax-20270421-bishop-england@westashleyboyslacrosse.com
+DTSTAMP:20261222T171500Z
+DTSTART;TZID=America/New_York:20270421T180000
+DTEND;TZID=America/New_York:20270421T200000
+SUMMARY:West Ashley vs Bishop England (Home)
+LOCATION:West Ashley High School
+DESCRIPTION:West Ashley High School boys lacrosse. Home game vs Bishop Engl
+ and. Start time 6:00 PM. TENTATIVE: awaiting confirmation. Post-game tailg
+ ate. Schedule: https://westashleyboyslacrosse.com/schedule/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
